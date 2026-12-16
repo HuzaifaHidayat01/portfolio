@@ -106,3 +106,8 @@ h1,h2,h3,.logo{font-weight:500;letter-spacing:-.005em}
 .wipe.out i,.wipe.idle i{transform:scaleY(0);transform-origin:top}
 @media(max-width:860px){.panels{grid-template-columns:1fr}.panel{border-right:0;border-bottom:1px solid var(--line)}.bar nav{gap:16px;font-size:.88rem}.logo span{display:none}.hero2{min-height:88vh}}
 @media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}}
+
+.hero2 h1{font-family:var(--body),Arial,Helvetica,sans-serif;font-weight:700;letter-spacing:-.025em;line-height:1.08;max-width:none}
+.hero2 h1 span{display:block}.hero2 .l1{font-size:clamp(2.6rem,7.2vw,5.8rem)}
+.hero2 .l2,.hero2 .l3{font-size:clamp(1.3rem,3.5vw,2.85rem);margin-top:.35em}.hero2 .l2{color:var(--glow)}
+.hero2 .kicker{margin:34px 0 18px}

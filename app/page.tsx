@@ -21,8 +21,8 @@ export default function Home() {
   <g stroke="#e9e4d8" strokeWidth="2">{[0, 1, 2, 3, 4, 5].map(i => <line key={i} x1={560 + i * 30} x2={1380 - i * 30} y1={662 + i * 16} y2={662 + i * 16} opacity={0.3 - i * 0.045} />)}</g>
 </svg>
       <div className="wrap hcopy">
+        <h1><span className="l1">Accurate Quantity</span><span className="l2">Clear BOQs, Project Planning and Schedule</span><span className="l3">Projects that finish on time.</span></h1>
         <p className="kicker">{site.title}</p>
-        <h1>Accurate quantities. <em>Clear BOQs.</em> Projects that finish on time.</h1>
         <p className="lead">I'm {site.name}, a planning engineer. I measure quantities from your drawings, prepare priced bills of quantities, build Primavera P6 schedules and design Excel invoices, receipts and quotations that fill themselves in.</p>
         <div className="row"><a className="btn" href="/projects">View projects</a><a className="btn ghost" href={site.cv} download>Download CV</a></div>
       </div>
