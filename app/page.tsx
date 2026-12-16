@@ -13,12 +13,14 @@ export default function Home() {
     {Array.from({ length: 16 }, (_, i) => <path className="flow" key={i} style={{ animationDelay: `${i * 0.09}s` }} d={`M-60 ${110 + i * 15} C 380 ${10 + i * 32}, 820 ${270 - i * 7}, 1660 ${50 + i * 24}`} strokeWidth={1 + (i % 3) * 0.7} opacity={0.16 + i * 0.035} />)}
   </g>
   <rect y="640" width="1600" height="260" fill="#04060b"/>
+  <g transform="translate(388 128) scale(.8)">
   <g fill="#0c0c0c" stroke="#3a3a38" strokeWidth="2"><rect x="620" y="380" width="700" height="130"/><rect x="520" y="510" width="900" height="130"/></g>
   <g fill="#1b1b1a"><rect x="600" y="372" width="740" height="9"/><rect x="500" y="503" width="940" height="9"/></g>
   <g id="win" fill="url(#gl)"><rect x="650" y="402" width="300" height="88"/><rect x="990" y="402" width="300" height="88"/><rect x="550" y="535" width="250" height="88"/><rect x="830" y="535" width="250" height="88"/><rect x="1110" y="535" width="280" height="88"/></g>
   <g filter="url(#bl)" opacity=".7" fill="url(#gl)"><rect x="650" y="402" width="640" height="88"/><rect x="550" y="535" width="840" height="88"/></g>
+  </g>
   <g fill="#03050a"><circle cx="340" cy="590" r="150"/><circle cx="1500" cy="580" r="170"/><circle cx="170" cy="640" r="120"/></g>
-  <g stroke="#e9e4d8" strokeWidth="2">{[0, 1, 2, 3, 4, 5].map(i => <line key={i} x1={560 + i * 30} x2={1380 - i * 30} y1={662 + i * 16} y2={662 + i * 16} opacity={0.3 - i * 0.045} />)}</g>
+  <g transform="translate(388 128) scale(.8)" stroke="#e9e4d8" strokeWidth="2">{[0, 1, 2, 3, 4, 5].map(i => <line key={i} x1={560 + i * 30} x2={1380 - i * 30} y1={662 + i * 16} y2={662 + i * 16} opacity={0.3 - i * 0.045} />)}</g>
 </svg>
       <div className="wrap hcopy">
         <h1><span className="l1">Accurate Quantity</span><span className="l2">Clear BOQs, Project Planning and Schedule</span><span className="l3">Projects that finish on time.</span></h1>
