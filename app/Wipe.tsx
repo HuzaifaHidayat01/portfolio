@@ -13,7 +13,7 @@ export default function Wipe() {
     const h = (e: MouseEvent) => {
       const a = (e.target as HTMLElement).closest("a");
       const href = a?.getAttribute("href");
-      if (!a || !href || !href.startsWith("/") || href === path || a.target || e.metaKey || e.ctrlKey) return;
+      if (!a || !href || !href.startsWith("/") || href === path || a.target || a.hasAttribute("download") || /\.[a-z0-9]+$/i.test(href) || e.metaKey || e.ctrlKey) return;
       e.preventDefault(); setS("in");
       setTimeout(() => router.push(href), 600);
     };

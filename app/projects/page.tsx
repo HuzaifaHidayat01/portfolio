@@ -10,7 +10,7 @@ export default async function Projects() {
     <div className="wrap" style={{ paddingBottom: 90 }}>
       {projects.length === 0 && <p className="empty">Projects will appear here once they are published from the admin dashboard.</p>}
       <div className="grid">{projects.map(p=>
-          <article className="card proj" key={p.id}>
+          <article className="card proj rv" key={p.id}>
             {p.images?.[0] && <a href={p.images[0]} target="_blank" rel="noreferrer"><img src={p.images[0]} alt={p.title} loading="lazy" /></a>}
             <div className="pad">
               <span className="tag">{p.category}</span>
